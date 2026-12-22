@@ -21,3 +21,12 @@ created_at: "2026-12-21"
 <![alt text](image-3.png)>
 
 **Total time spent: 1 hr 1 min**
+
+
+# December 22nd 2026: <Initial Design Planning>
+
+<Edited keyboard layout in KiCAD, adjusted layout for bigger keys fixed columns>
+
+<![alt text](image-4.png)>
+
+**Total time spent: 59 min**
