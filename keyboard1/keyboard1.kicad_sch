@@ -1040,6 +1040,630 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Interface_Expansion:MCP23017x-x-ML"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -9.398 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MCP23017x-x-ML"
+				(at 11.176 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+				(at 5.08 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf"
+				(at 5.08 -27.94 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "16-bit I/O expander, I2C, interrupts, w pull-ups, GPA7/GPB7 output only (https://microchip.my.site.com/s/article/GPA7---GPB7-Cannot-Be-Used-as-Inputs-In-MCP23017), QFN-28"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Microchip port-expander GPIO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "QFN*6x6mm*P0.65mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MCP23017x-x-ML_0_1"
+				(rectangle
+					(start -10.16 22.86)
+					(end 10.16 -22.86)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MCP23017x-x-ML_1_1"
+				(pin bidirectional line
+					(at 12.7 -12.7 180)
+					(length 2.54)
+					(name "GPB4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -15.24 180)
+					(length 2.54)
+					(name "GPB5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -17.78 180)
+					(length 2.54)
+					(name "GPB6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -20.32 180)
+					(length 2.54)
+					(name "GPB7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 25.4 270)
+					(length 2.54)
+					(name "V_{DD}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -25.4 90)
+					(length 2.54)
+					(name "V_{SS}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -10.16 15.24 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 20.32 0)
+					(length 2.54)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 17.78 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -10.16 12.7 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -15.24 0)
+					(length 2.54)
+					(name "A0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -17.78 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -20.32 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "~{RESET}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "INTB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at -12.7 5.08 0)
+					(length 2.54)
+					(name "INTA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 20.32 180)
+					(length 2.54)
+					(name "GPA0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 17.78 180)
+					(length 2.54)
+					(name "GPA1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 15.24 180)
+					(length 2.54)
+					(name "GPA2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 12.7 180)
+					(length 2.54)
+					(name "GPA3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 10.16 180)
+					(length 2.54)
+					(name "GPA4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 7.62 180)
+					(length 2.54)
+					(name "GPA5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 5.08 180)
+					(length 2.54)
+					(name "GPA6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "GPA7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "GPB0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -5.08 180)
+					(length 2.54)
+					(name "GPB1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -7.62 180)
+					(length 2.54)
+					(name "GPB2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -10.16 180)
+					(length 2.54)
+					(name "GPB3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -25.4 90)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "LED:SK6812MINI-E"
 			(pin_names
 				(offset 0.254)
@@ -3972,6 +4596,16 @@
 	)
 	(wire
 		(pts
+			(xy -78.74 508) (xy -78.74 509.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ab3c30c-3e3a-4f6a-a70c-e7cedbd572f4")
+	)
+	(wire
+		(pts
 			(xy -39.37 477.52) (xy -39.37 482.6)
 		)
 		(stroke
@@ -4269,6 +4903,16 @@
 			(type default)
 		)
 		(uuid "1e1850fa-2da7-42f8-aa3d-8689ea2215ea")
+	)
+	(wire
+		(pts
+			(xy -80.01 509.27) (xy -78.74 509.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e536468-7b47-4205-b0f1-225e249e1964")
 	)
 	(wire
 		(pts
@@ -4972,16 +5616,6 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 365.76) (xy 260.5803 365.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d143ed8-f8f7-4f90-9279-91674f746fd4")
-	)
-	(wire
-		(pts
 			(xy 111.76 469.9) (xy 111.76 495.3)
 		)
 		(stroke
@@ -5482,6 +6116,16 @@
 	)
 	(wire
 		(pts
+			(xy -80.01 520.7) (xy -80.01 509.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6982c398-3845-4de5-8483-9905e01811e8")
+	)
+	(wire
+		(pts
 			(xy 392.43 533.4) (xy 420.37 533.4)
 		)
 		(stroke
@@ -5499,16 +6143,6 @@
 			(type default)
 		)
 		(uuid "6a42ae62-91a0-46ab-8d2d-d122f913ad70")
-	)
-	(wire
-		(pts
-			(xy -105.41 509.27) (xy -80.01 509.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ad05e90-de0d-41d0-b682-c130979d4e60")
 	)
 	(wire
 		(pts
@@ -6022,16 +6656,6 @@
 	)
 	(wire
 		(pts
-			(xy -80.01 509.27) (xy -80.01 520.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fe4a3f9-ba57-4d7b-b280-cc27802f2124")
-	)
-	(wire
-		(pts
 			(xy 124.46 508) (xy 139.7 508)
 		)
 		(stroke
@@ -6039,16 +6663,6 @@
 			(type default)
 		)
 		(uuid "913c88ea-0023-4f6f-b0bc-20722b32701f")
-	)
-	(wire
-		(pts
-			(xy 260.5803 365.76) (xy 260.5803 365.8374)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "916027c6-1341-4da2-84a8-a2bd83887ae9")
 	)
 	(wire
 		(pts
@@ -7780,7 +8394,7 @@
 		)
 		(uuid "ff5bcaab-729d-42cf-ba5a-919f33792ab2")
 	)
-	(label "ROW6"
+	(label "ROW5"
 		(at -146.05 534.67 0)
 		(effects
 			(font
@@ -7793,7 +8407,7 @@
 		)
 		(uuid "00a18785-72cb-4743-92f2-a912de28943f")
 	)
-	(label "COL17"
+	(label "COL16"
 		(at 351.79 367.03 0)
 		(effects
 			(font
@@ -7806,7 +8420,7 @@
 		)
 		(uuid "083a4ced-7d04-4d9a-97e7-843197988626")
 	)
-	(label "COL16"
+	(label "COL15"
 		(at 283.21 367.03 0)
 		(effects
 			(font
@@ -7819,7 +8433,7 @@
 		)
 		(uuid "0ed6f9c6-2421-431b-b7d2-05d03533bf6f")
 	)
-	(label "COL6"
+	(label "COL5"
 		(at 2.54 367.03 0)
 		(effects
 			(font
@@ -7832,7 +8446,7 @@
 		)
 		(uuid "1c1a460c-3b8b-4888-aa45-d1b7d2bb489b")
 	)
-	(label "ROW5"
+	(label "ROW4"
 		(at -146.05 509.27 0)
 		(effects
 			(font
@@ -7845,7 +8459,7 @@
 		)
 		(uuid "1f076bb9-0ec9-4516-aaae-492b31be3cfb")
 	)
-	(label "COL2"
+	(label "COL1"
 		(at -105.41 367.03 0)
 		(effects
 			(font
@@ -7858,7 +8472,7 @@
 		)
 		(uuid "2e830d8b-6b92-4db5-aafb-fd88efa47faa")
 	)
-	(label "COL3"
+	(label "COL2"
 		(at -78.74 367.03 0)
 		(effects
 			(font
@@ -7871,7 +8485,7 @@
 		)
 		(uuid "42ad2a0f-5fde-412f-9876-2165ca9b8388")
 	)
-	(label "COL14"
+	(label "COL13"
 		(at 226.06 367.03 0)
 		(effects
 			(font
@@ -7884,7 +8498,7 @@
 		)
 		(uuid "445586be-89d7-4504-b810-2dc17a6f1ebf")
 	)
-	(label "COL19"
+	(label "COL18"
 		(at 407.67 367.03 0)
 		(effects
 			(font
@@ -7897,7 +8511,7 @@
 		)
 		(uuid "540a0d84-0b82-4eff-a19d-af22456c06db")
 	)
-	(label "COL18"
+	(label "COL17"
 		(at 379.73 367.03 0)
 		(effects
 			(font
@@ -7910,7 +8524,7 @@
 		)
 		(uuid "572bd7f7-016d-454d-8315-06fdadfa38f6")
 	)
-	(label "COL1"
+	(label "COL0"
 		(at -130.81 367.03 0)
 		(effects
 			(font
@@ -7935,7 +8549,7 @@
 		)
 		(uuid "5af4dda9-ecd1-42b8-965b-6a5333916a34")
 	)
-	(label "COL15"
+	(label "COL14"
 		(at 255.27 367.03 0)
 		(effects
 			(font
@@ -7948,7 +8562,7 @@
 		)
 		(uuid "5c43235d-8b93-44aa-95b6-aa22c0f44814")
 	)
-	(label "COL7"
+	(label "COL6"
 		(at 30.48 367.03 0)
 		(effects
 			(font
@@ -7961,7 +8575,7 @@
 		)
 		(uuid "62c43352-2a19-49db-b7ad-0e3caff5c493")
 	)
-	(label "COL5"
+	(label "COL4"
 		(at -24.13 367.03 0)
 		(effects
 			(font
@@ -7986,7 +8600,7 @@
 		)
 		(uuid "715052f3-bc9b-424d-b0d7-b235c99ef4f8")
 	)
-	(label "ROW1"
+	(label "ROW0"
 		(at -146.05 407.67 0)
 		(effects
 			(font
@@ -7999,7 +8613,7 @@
 		)
 		(uuid "756f27be-2d62-4bf9-bcf7-2300e20b3b50")
 	)
-	(label "COL12"
+	(label "COL11"
 		(at 167.64 367.03 0)
 		(effects
 			(font
@@ -8012,7 +8626,7 @@
 		)
 		(uuid "76be12b5-5c7a-4770-9a8f-216e4eb951e2")
 	)
-	(label "COL13"
+	(label "COL12"
 		(at 196.85 367.03 0)
 		(effects
 			(font
@@ -8025,7 +8639,7 @@
 		)
 		(uuid "7e522931-f223-4a1c-9753-974267c6210f")
 	)
-	(label "COL10"
+	(label "COL9"
 		(at 111.76 367.03 0)
 		(effects
 			(font
@@ -8050,7 +8664,7 @@
 		)
 		(uuid "aee4234f-80bb-4660-bdeb-c5644d4486a3")
 	)
-	(label "COL9"
+	(label "COL8"
 		(at 83.82 367.03 0)
 		(effects
 			(font
@@ -8063,7 +8677,7 @@
 		)
 		(uuid "b4f81d37-bde4-4fb6-83c9-ba94b9ea22c6")
 	)
-	(label "ROW2"
+	(label "ROW1"
 		(at -146.05 433.07 0)
 		(effects
 			(font
@@ -8076,7 +8690,7 @@
 		)
 		(uuid "b851ad8c-4768-4f30-88aa-b89c3bb3f7cc")
 	)
-	(label "ROW3"
+	(label "ROW2"
 		(at -146.05 458.47 0)
 		(effects
 			(font
@@ -8089,7 +8703,7 @@
 		)
 		(uuid "be802ec7-c4ba-4661-a9b1-5fbb35aa2120")
 	)
-	(label "ROW4"
+	(label "ROW3"
 		(at -146.05 483.87 0)
 		(effects
 			(font
@@ -8102,7 +8716,7 @@
 		)
 		(uuid "bffd66f6-96bc-4135-83b4-f85724cf60b8")
 	)
-	(label "COL11"
+	(label "COL10"
 		(at 139.7 367.03 0)
 		(effects
 			(font
@@ -8127,7 +8741,7 @@
 		)
 		(uuid "d5003b3b-199a-4f03-ba0d-b9bcb38aed5f")
 	)
-	(label "COL4"
+	(label "COL3"
 		(at -52.07 367.03 0)
 		(effects
 			(font
@@ -8140,7 +8754,7 @@
 		)
 		(uuid "e3bab478-a5f9-48de-ba6e-172b87d0141f")
 	)
-	(label "COL8"
+	(label "COL7"
 		(at 57.15 367.03 0)
 		(effects
 			(font
@@ -12933,6 +13547,171 @@
 			(project "keyboard1"
 				(path "/43a3314a-0da9-4d67-ac6a-2e97aca82f05"
 					(reference "S1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Interface_Expansion:MCP23017x-x-ML")
+		(at 144.78 293.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "52364761-1a96-4148-a383-2ea4413ed750")
+		(property "Reference" "U1"
+			(at 146.9233 265.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MCP23017x-x-ML"
+			(at 146.9233 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+			(at 149.86 318.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf"
+			(at 149.86 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "16-bit I/O expander, I2C, interrupts, w pull-ups, GPA7/GPB7 output only (https://microchip.my.site.com/s/article/GPA7---GPB7-Cannot-Be-Used-as-Inputs-In-MCP23017), QFN-28"
+			(at 144.78 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "26"
+			(uuid "8fa8d1d5-5f88-479d-87da-3c2ed94e9733")
+		)
+		(pin "25"
+			(uuid "71623f9c-8224-4f52-bfd4-541229333f46")
+		)
+		(pin "28"
+			(uuid "849a3fb1-737f-43a2-a3d9-af9fcf4b16ce")
+		)
+		(pin "29"
+			(uuid "b1890012-dfa2-4e0e-ae89-8060cd1990fe")
+		)
+		(pin "27"
+			(uuid "acad679f-6a3e-47e1-9141-9c21bf108c05")
+		)
+		(pin "12"
+			(uuid "7868be1e-452b-40b5-b0df-5fb7546ec68a")
+		)
+		(pin "22"
+			(uuid "d9e3b117-2323-49de-b896-1043971c4d38")
+		)
+		(pin "14"
+			(uuid "b8d07231-fbc4-4e0d-ab42-7e57dec67cc6")
+		)
+		(pin "15"
+			(uuid "ee2fa1d2-1d27-47ec-bcda-def99cdcfb7c")
+		)
+		(pin "7"
+			(uuid "6fa7f987-a340-4e83-9496-f824245089a4")
+		)
+		(pin "23"
+			(uuid "6ef35b64-aa29-40c8-a9d0-d887957aa7e9")
+		)
+		(pin "5"
+			(uuid "156ff5a5-ca4b-40c2-a7b0-b4b0c8fb5220")
+		)
+		(pin "4"
+			(uuid "f98cde1e-3e26-46c4-bc00-64620d1527a0")
+		)
+		(pin "20"
+			(uuid "55389325-f3a8-4540-8a84-5ab2002a4f3c")
+		)
+		(pin "18"
+			(uuid "e31246a7-ea72-4ea7-ab29-c3a1c4d7414c")
+		)
+		(pin "2"
+			(uuid "be8ee056-66d8-4ecb-b305-926cc80cfb17")
+		)
+		(pin "13"
+			(uuid "7e30e74c-dc04-49f0-94e0-06ff509cd55c")
+		)
+		(pin "11"
+			(uuid "5c3eda13-78ce-47e8-82bc-b7fd5e2b7cbd")
+		)
+		(pin "6"
+			(uuid "d4c982e8-69c0-4556-b748-2dc853ffed41")
+		)
+		(pin "19"
+			(uuid "c2efa035-4a7c-4cda-80f7-67ecc65b16a4")
+		)
+		(pin "16"
+			(uuid "5174f646-ff99-4607-a636-ccb43ab362b7")
+		)
+		(pin "1"
+			(uuid "4d7c2701-201a-4968-8f62-614c307e6d27")
+		)
+		(pin "3"
+			(uuid "18d0c8ac-3e59-4afb-916f-80cdce78c026")
+		)
+		(pin "17"
+			(uuid "44cfb918-e67e-4278-8e4a-0cb34e0c6bbf")
+		)
+		(pin "21"
+			(uuid "a447c90e-5fee-4f8f-ac96-4f35e6532242")
+		)
+		(pin "10"
+			(uuid "d63141ad-f016-4a7b-a56f-239b2c805235")
+		)
+		(pin "9"
+			(uuid "628171d4-b559-4fb0-a217-1f4ce8960707")
+		)
+		(pin "8"
+			(uuid "4f703a59-85bc-4ed7-a883-3b40b3fd4acb")
+		)
+		(pin "24"
+			(uuid "72b3e9c2-6f14-433e-8dfc-73cccb06ec72")
+		)
+		(instances
+			(project "keyboard1"
+				(path "/43a3314a-0da9-4d67-ac6a-2e97aca82f05"
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -20955,7 +21734,7 @@
 	)
 	(symbol
 		(lib_id "MCU_Module:RaspberryPi_Pico")
-		(at 200.66 83.82 0)
+		(at 86.36 290.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20966,7 +21745,7 @@
 		(fields_autoplaced yes)
 		(uuid "b5d50f71-1f58-4e6a-9d4b-84469db9997c")
 		(property "Reference" "A1"
-			(at 202.8033 118.11 0)
+			(at 88.5033 325.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20977,7 +21756,7 @@
 			)
 		)
 		(property "Value" "RaspberryPi_Pico"
-			(at 202.8033 120.65 0)
+			(at 88.5033 327.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20988,7 +21767,7 @@
 			)
 		)
 		(property "Footprint" "Module:RaspberryPi_Pico_Common_Unspecified"
-			(at 200.66 130.81 0)
+			(at 86.36 337.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20999,7 +21778,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf"
-			(at 200.66 133.35 0)
+			(at 86.36 340.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21010,7 +21789,7 @@
 			)
 		)
 		(property "Description" "Versatile and inexpensive microcontroller module powered by RP2040 dual-core Arm Cortex-M0+ processor up to 133 MHz, 264kB SRAM, 2MB QSPI flash; also supports Raspberry Pi Pico 2"
-			(at 200.66 135.89 0)
+			(at 86.36 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22255,7 +23034,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 106.68 53.34 0)
+		(at 109.22 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22266,7 +23045,7 @@
 		(fields_autoplaced yes)
 		(uuid "cae802d4-8396-454e-81c8-0102416df96a")
 		(property "Reference" "D2"
-			(at 120.65 46.9198 0)
+			(at 123.19 51.9998 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22276,7 +23055,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 120.65 49.4598 0)
+			(at 123.19 54.5398 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22286,7 +23065,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 107.95 60.96 0)
+			(at 110.49 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22298,7 +23077,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 109.22 62.865 0)
+			(at 111.76 67.945 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22310,7 +23089,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 106.68 53.34 0)
+			(at 109.22 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
