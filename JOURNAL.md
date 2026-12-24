@@ -47,8 +47,8 @@ Edited keyboard layout in KiCAD, realized that I needed more pins so added an MC
 
 # December 23rd 2026: <Initial Design Planning in KiCAD>
 
-Edited some more parts in my keyboard layout in KiCAD, replaced the old MCP with an MCP23S17, connected that MCP to the Raspberry Pi Pico, then connect the rows and columns to the Raspberry Pi Pico and MCP 23S17 (Unfortunately forgot to record this part, which took ~32 min). After that, I used the ERC to check for errors and warnings. I had some errors within my buttons on my keyboard, some wiring between the rows and Raspberry Pi Pico, and the capacitor connecting VDD to VSS of the MCP 23S17. I fixed all of them and have no more errors, but still have some warnings. I also added an extra row to the top of my keyboard because I miscounted my rows.
+Edited some more parts in my keyboard layout in KiCAD, replaced the old MCP with an MCP23S17, connected that MCP to the Raspberry Pi Pico, then connect the rows and columns to the Raspberry Pi Pico and MCP 23S17. After that, I used the ERC to check for errors and warnings. I had some errors within my buttons on my keyboard, some wiring between the rows and Raspberry Pi Pico, and the capacitor connecting VDD to VSS of the MCP 23S17. I fixed all of them and have no more errors, but still have some warnings. I also added an extra row to the top of my keyboard because I miscounted my rows.
 
 ![alt text](image-6.png)![alt text](image-7.png)![alt text](image-8.png)
 
-**Total time spent: 27 min**
+**Total time spent: 59 min**
