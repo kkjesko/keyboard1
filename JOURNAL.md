@@ -52,3 +52,13 @@ Edited some more parts in my keyboard layout in KiCAD, replaced the old MCP with
 ![alt text](image-6.png)![alt text](image-7.png)![alt text](image-8.png)
 
 **Total time spent: 59 min**
+
+
+
+# December 24th 2026: <Initial Design Planning in KiCAD>
+
+Edited some more parts in my keyboard layout in KiCAD, removed unnecessary junctions, and got rid of all wires connecting rows and colummns to the Raspberry Pi Pico and MCP. Also added 0.91 inch OLED screen and Rotary Encoder Switch and connected both to Raspberry Pi Pico, and to do that I moved some columns on the right side of the Rasperry Pi Pico to the right side of the MCP. Lastly, learned and looked into how to setup RGB layout for keyboard, but did not create it yet, and ran ERC to check for any errors and warnings, and received none.
+
+![alt text](image-9.png)![alt text](image-10.png)![alt text](image-11.png)
+
+**Total time spent: 2 hrs 6 min**
